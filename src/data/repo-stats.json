@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-28T10:21:30.118Z",
+  "updatedAt": "2026-11-29T10:19:23.270Z",
   "note": "该文件由 .github/workflows/sync-repos.yml 定时调用 scripts/sync-repos.mjs 自动更新（数据来自 GitHub REST API）。",
   "repos": {
     "aider-ai/aider": {
-      "stars": 50290,
+      "stars": 50304,
       "forks": 5197,
       "description": "aider is AI pair programming in your terminal",
       "homepage": "https://aider.chat/",
@@ -27,8 +27,8 @@
       "archived": false
     },
     "microsoft/autogen": {
-      "stars": 61967,
-      "forks": 9427,
+      "stars": 61965,
+      "forks": 9430,
       "description": "A programming framework for agentic AI",
       "homepage": "https://microsoft.github.io/autogen/",
       "topics": [
@@ -48,8 +48,8 @@
       "archived": true
     },
     "stackblitz/bolt.new": {
-      "stars": 16612,
-      "forks": 14847,
+      "stars": 16615,
+      "forks": 14850,
       "description": "Prompt, run, edit, and deploy full-stack web applications. -- bolt.new -- Help Center: https://support.bolt.new/ -- Community Support: https://discord.com/invite/stackblitz",
       "homepage": "https://bolt.new",
       "topics": [
@@ -63,22 +63,22 @@
       "archived": false
     },
     "anthropics/claude-code": {
-      "stars": 157357,
-      "forks": 25102,
+      "stars": 157455,
+      "forks": 25095,
       "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
       "homepage": "https://code.claude.com/docs/en/overview",
       "topics": [],
-      "pushedAt": "2026-11-28T09:24:06Z",
+      "pushedAt": "2026-11-29T03:12:41Z",
       "license": null,
       "archived": false
     },
     "cline/cline": {
-      "stars": 71963,
-      "forks": 7979,
+      "stars": 71979,
+      "forks": 7982,
       "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
       "homepage": "https://cline.bot",
       "topics": [],
-      "pushedAt": "2026-11-27T19:44:04Z",
+      "pushedAt": "2026-11-28T14:56:15Z",
       "license": "Apache-2.0",
       "archived": false
     },
@@ -93,8 +93,8 @@
       "archived": false
     },
     "continuedev/continue": {
-      "stars": 36587,
-      "forks": 5593,
+      "stars": 36588,
+      "forks": 5596,
       "description": "open-source coding agent",
       "homepage": "https://continue.dev",
       "topics": [
@@ -104,13 +104,13 @@
         "developer-tools",
         "open-source"
       ],
-      "pushedAt": "2026-11-27T03:39:02Z",
+      "pushedAt": "2026-11-28T19:29:54Z",
       "license": "Apache-2.0",
       "archived": false
     },
     "crewaiinc/crewai": {
-      "stars": 61339,
-      "forks": 9315,
+      "stars": 61353,
+      "forks": 9326,
       "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
       "homepage": "https://crewai.com",
       "topics": [
@@ -120,13 +120,13 @@
         "aiagentframework",
         "llms"
       ],
-      "pushedAt": "2026-11-28T03:07:52Z",
+      "pushedAt": "2026-11-29T10:15:58Z",
       "license": "MIT",
       "archived": false
     },
     "google-gemini/gemini-cli": {
-      "stars": 109279,
-      "forks": 15027,
+      "stars": 109349,
+      "forks": 15038,
       "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
       "homepage": "https://geminicli.com",
       "topics": [
@@ -138,13 +138,13 @@
         "mcp-client",
         "mcp-server"
       ],
-      "pushedAt": "2026-11-28T01:12:45Z",
+      "pushedAt": "2026-11-29T01:16:33Z",
       "license": "Apache-2.0",
       "archived": false
     },
     "foundationagents/metagpt": {
-      "stars": 71509,
-      "forks": 9129,
+      "stars": 71513,
+      "forks": 9130,
       "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
       "homepage": "https://atoms.dev/",
       "topics": [
@@ -159,28 +159,28 @@
       "archived": false
     },
     "openai/codex": {
-      "stars": 136678,
-      "forks": 21661,
+      "stars": 136733,
+      "forks": 21669,
       "description": "Lightweight coding agent that runs in your terminal",
       "homepage": "",
       "topics": [],
-      "pushedAt": "2026-11-28T06:14:08Z",
+      "pushedAt": "2026-11-29T03:42:52Z",
       "license": "Apache-2.0",
       "archived": false
     },
     "sst/opencode": {
-      "stars": 229697,
-      "forks": 31287,
+      "stars": 229890,
+      "forks": 31326,
       "description": "The open source coding agent.",
       "homepage": "https://opencode.ai",
       "topics": [],
-      "pushedAt": "2026-11-28T10:03:26Z",
+      "pushedAt": "2026-11-29T10:15:09Z",
       "license": "MIT",
       "archived": false
     },
     "all-hands-ai/openhands": {
-      "stars": 94484,
-      "forks": 12674,
+      "stars": 94532,
+      "forks": 12685,
       "description": "🙌 OpenHands: AI-Driven Development",
       "homepage": "https://openhands.dev",
       "topics": [
@@ -194,12 +194,12 @@
         "llm",
         "openai"
       ],
-      "pushedAt": "2026-11-28T08:58:37Z",
+      "pushedAt": "2026-11-29T09:32:15Z",
       "license": "MIT",
       "archived": false
     },
     "roovetgit/roo-code": {
-      "stars": 24237,
+      "stars": 24236,
       "forks": 3446,
       "description": "Roo Code gives you a whole dev team of AI agents in your code editor.",
       "homepage": "https://roocode.com",
@@ -209,7 +209,7 @@
       "archived": true
     },
     "tabbyml/tabby": {
-      "stars": 33949,
+      "stars": 33948,
       "forks": 1801,
       "description": "Self-hosted AI coding assistant",
       "homepage": "https://tabbyml.com",
@@ -229,8 +229,8 @@
       "archived": false
     },
     "zed-industries/zed": {
-      "stars": 95889,
-      "forks": 11898,
+      "stars": 95944,
+      "forks": 11914,
       "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
       "homepage": "https://zed.dev",
       "topics": [
@@ -239,7 +239,7 @@
         "text-editor",
         "zed"
       ],
-      "pushedAt": "2026-11-28T09:46:55Z",
+      "pushedAt": "2026-11-29T02:50:17Z",
       "license": "NOASSERTION",
       "archived": false
     }
