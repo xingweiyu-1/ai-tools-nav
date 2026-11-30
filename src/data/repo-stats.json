@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-29T10:19:23.270Z",
+  "updatedAt": "2026-11-30T11:31:30.780Z",
   "note": "该文件由 .github/workflows/sync-repos.yml 定时调用 scripts/sync-repos.mjs 自动更新（数据来自 GitHub REST API）。",
   "repos": {
     "aider-ai/aider": {
-      "stars": 50304,
-      "forks": 5197,
+      "stars": 50321,
+      "forks": 5200,
       "description": "aider is AI pair programming in your terminal",
       "homepage": "https://aider.chat/",
       "topics": [
@@ -28,7 +28,7 @@
     },
     "microsoft/autogen": {
       "stars": 61965,
-      "forks": 9430,
+      "forks": 9431,
       "description": "A programming framework for agentic AI",
       "homepage": "https://microsoft.github.io/autogen/",
       "topics": [
@@ -63,22 +63,22 @@
       "archived": false
     },
     "anthropics/claude-code": {
-      "stars": 157455,
-      "forks": 25095,
+      "stars": 157571,
+      "forks": 25114,
       "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
       "homepage": "https://code.claude.com/docs/en/overview",
       "topics": [],
-      "pushedAt": "2026-11-29T03:12:41Z",
+      "pushedAt": "2026-11-30T07:02:03Z",
       "license": null,
       "archived": false
     },
     "cline/cline": {
-      "stars": 71979,
-      "forks": 7982,
+      "stars": 71997,
+      "forks": 7986,
       "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
       "homepage": "https://cline.bot",
       "topics": [],
-      "pushedAt": "2026-11-28T14:56:15Z",
+      "pushedAt": "2026-11-30T07:08:24Z",
       "license": "Apache-2.0",
       "archived": false
     },
@@ -93,8 +93,8 @@
       "archived": false
     },
     "continuedev/continue": {
-      "stars": 36588,
-      "forks": 5596,
+      "stars": 36592,
+      "forks": 5598,
       "description": "open-source coding agent",
       "homepage": "https://continue.dev",
       "topics": [
@@ -104,13 +104,13 @@
         "developer-tools",
         "open-source"
       ],
-      "pushedAt": "2026-11-28T19:29:54Z",
+      "pushedAt": "2026-11-29T23:45:12Z",
       "license": "Apache-2.0",
       "archived": false
     },
     "crewaiinc/crewai": {
-      "stars": 61353,
-      "forks": 9326,
+      "stars": 61379,
+      "forks": 9335,
       "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
       "homepage": "https://crewai.com",
       "topics": [
@@ -120,13 +120,13 @@
         "aiagentframework",
         "llms"
       ],
-      "pushedAt": "2026-11-29T10:15:58Z",
+      "pushedAt": "2026-11-30T11:11:09Z",
       "license": "MIT",
       "archived": false
     },
     "google-gemini/gemini-cli": {
-      "stars": 109349,
-      "forks": 15038,
+      "stars": 109414,
+      "forks": 15041,
       "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
       "homepage": "https://geminicli.com",
       "topics": [
@@ -138,13 +138,13 @@
         "mcp-client",
         "mcp-server"
       ],
-      "pushedAt": "2026-11-29T01:16:33Z",
+      "pushedAt": "2026-11-30T01:14:00Z",
       "license": "Apache-2.0",
       "archived": false
     },
     "foundationagents/metagpt": {
-      "stars": 71513,
-      "forks": 9130,
+      "stars": 71526,
+      "forks": 9133,
       "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
       "homepage": "https://atoms.dev/",
       "topics": [
@@ -159,28 +159,28 @@
       "archived": false
     },
     "openai/codex": {
-      "stars": 136733,
-      "forks": 21669,
+      "stars": 136857,
+      "forks": 21684,
       "description": "Lightweight coding agent that runs in your terminal",
       "homepage": "",
       "topics": [],
-      "pushedAt": "2026-11-29T03:42:52Z",
+      "pushedAt": "2026-11-30T09:41:32Z",
       "license": "Apache-2.0",
       "archived": false
     },
     "sst/opencode": {
-      "stars": 229890,
-      "forks": 31326,
+      "stars": 230124,
+      "forks": 31383,
       "description": "The open source coding agent.",
       "homepage": "https://opencode.ai",
       "topics": [],
-      "pushedAt": "2026-11-29T10:15:09Z",
+      "pushedAt": "2026-11-30T11:02:29Z",
       "license": "MIT",
       "archived": false
     },
     "all-hands-ai/openhands": {
-      "stars": 94532,
-      "forks": 12685,
+      "stars": 94601,
+      "forks": 12703,
       "description": "🙌 OpenHands: AI-Driven Development",
       "homepage": "https://openhands.dev",
       "topics": [
@@ -194,13 +194,13 @@
         "llm",
         "openai"
       ],
-      "pushedAt": "2026-11-29T09:32:15Z",
+      "pushedAt": "2026-11-30T10:32:24Z",
       "license": "MIT",
       "archived": false
     },
     "roovetgit/roo-code": {
-      "stars": 24236,
-      "forks": 3446,
+      "stars": 24234,
+      "forks": 3447,
       "description": "Roo Code gives you a whole dev team of AI agents in your code editor.",
       "homepage": "https://roocode.com",
       "topics": [],
@@ -209,7 +209,7 @@
       "archived": true
     },
     "tabbyml/tabby": {
-      "stars": 33948,
+      "stars": 33946,
       "forks": 1801,
       "description": "Self-hosted AI coding assistant",
       "homepage": "https://tabbyml.com",
@@ -229,8 +229,8 @@
       "archived": false
     },
     "zed-industries/zed": {
-      "stars": 95944,
-      "forks": 11914,
+      "stars": 96038,
+      "forks": 11927,
       "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
       "homepage": "https://zed.dev",
       "topics": [
@@ -239,7 +239,7 @@
         "text-editor",
         "zed"
       ],
-      "pushedAt": "2026-11-29T02:50:17Z",
+      "pushedAt": "2026-11-30T10:53:13Z",
       "license": "NOASSERTION",
       "archived": false
     }
