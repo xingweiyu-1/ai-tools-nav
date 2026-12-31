@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-30T09:17:44.683Z",
+  "updatedAt": "2026-12-31T09:21:56.387Z",
   "note": "该文件由 .github/workflows/sync-repos.yml 定时调用 scripts/sync-repos.mjs 自动更新（数据来自 GitHub REST API）。",
   "repos": {
     "aider-ai/aider": {
-      "stars": 50652,
-      "forks": 5229,
+      "stars": 50657,
+      "forks": 5227,
       "description": "aider is AI pair programming in your terminal",
       "homepage": "https://aider.chat/",
       "topics": [
@@ -27,8 +27,8 @@
       "archived": false
     },
     "microsoft/autogen": {
-      "stars": 62037,
-      "forks": 9485,
+      "stars": 62032,
+      "forks": 9487,
       "description": "A programming framework for agentic AI",
       "homepage": "https://microsoft.github.io/autogen/",
       "topics": [
@@ -48,8 +48,8 @@
       "archived": true
     },
     "stackblitz/bolt.new": {
-      "stars": 16636,
-      "forks": 14858,
+      "stars": 16635,
+      "forks": 14856,
       "description": "Prompt, run, edit, and deploy full-stack web applications. -- bolt.new -- Help Center: https://support.bolt.new/ -- Community Support: https://discord.com/invite/stackblitz",
       "homepage": "https://bolt.new",
       "topics": [
@@ -63,22 +63,22 @@
       "archived": false
     },
     "anthropics/claude-code": {
-      "stars": 160960,
-      "forks": 24917,
+      "stars": 161050,
+      "forks": 24931,
       "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
       "homepage": "https://code.claude.com/docs/en/overview",
       "topics": [],
-      "pushedAt": "2026-12-30T07:35:49Z",
+      "pushedAt": "2026-12-31T09:05:33Z",
       "license": null,
       "archived": false
     },
     "cline/cline": {
-      "stars": 72444,
-      "forks": 8297,
+      "stars": 72462,
+      "forks": 8303,
       "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
       "homepage": "https://cline.bot",
       "topics": [],
-      "pushedAt": "2026-12-23T21:24:18Z",
+      "pushedAt": "2026-12-30T21:24:23Z",
       "license": "Apache-2.0",
       "archived": false
     },
@@ -93,8 +93,8 @@
       "archived": false
     },
     "continuedev/continue": {
-      "stars": 36756,
-      "forks": 5665,
+      "stars": 36760,
+      "forks": 5668,
       "description": "open-source coding agent",
       "homepage": "https://continue.dev",
       "topics": [
@@ -109,8 +109,8 @@
       "archived": false
     },
     "crewaiinc/crewai": {
-      "stars": 62398,
-      "forks": 9708,
+      "stars": 62433,
+      "forks": 9724,
       "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
       "homepage": "https://crewai.com",
       "topics": [
@@ -120,13 +120,13 @@
         "aiagentframework",
         "llms"
       ],
-      "pushedAt": "2026-12-30T00:29:36Z",
+      "pushedAt": "2026-12-31T09:12:50Z",
       "license": "MIT",
       "archived": false
     },
     "google-gemini/gemini-cli": {
-      "stars": 110416,
-      "forks": 15265,
+      "stars": 110471,
+      "forks": 15278,
       "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
       "homepage": "https://geminicli.com",
       "topics": [
@@ -138,13 +138,13 @@
         "mcp-client",
         "mcp-server"
       ],
-      "pushedAt": "2026-12-30T00:34:06Z",
+      "pushedAt": "2026-12-31T01:06:23Z",
       "license": "Apache-2.0",
       "archived": false
     },
     "foundationagents/metagpt": {
-      "stars": 71890,
-      "forks": 9179,
+      "stars": 71900,
+      "forks": 9183,
       "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
       "homepage": "https://atoms.dev/",
       "topics": [
@@ -159,8 +159,8 @@
       "archived": false
     },
     "openai/codex": {
-      "stars": 140663,
-      "forks": 22283,
+      "stars": 140788,
+      "forks": 22302,
       "description": "Coding agent that runs in your terminal",
       "homepage": "",
       "topics": [],
@@ -169,18 +169,18 @@
       "archived": false
     },
     "sst/opencode": {
-      "stars": 237786,
-      "forks": 32981,
+      "stars": 238132,
+      "forks": 33058,
       "description": "The open source coding agent.",
       "homepage": "https://opencode.ai",
       "topics": [],
-      "pushedAt": "2026-12-30T09:16:46Z",
+      "pushedAt": "2026-12-31T08:47:53Z",
       "license": "MIT",
       "archived": false
     },
     "all-hands-ai/openhands": {
-      "stars": 96699,
-      "forks": 13044,
+      "stars": 96753,
+      "forks": 13054,
       "description": "🙌 OpenHands: AI-Driven Development",
       "homepage": "https://openhands.dev",
       "topics": [
@@ -194,13 +194,13 @@
         "llm",
         "openai"
       ],
-      "pushedAt": "2026-12-29T16:20:36Z",
+      "pushedAt": "2026-12-31T00:37:59Z",
       "license": "MIT",
       "archived": false
     },
     "roovetgit/roo-code": {
-      "stars": 24213,
-      "forks": 3457,
+      "stars": 24212,
+      "forks": 3455,
       "description": "Roo Code gives you a whole dev team of AI agents in your code editor.",
       "homepage": "https://roocode.com",
       "topics": [],
@@ -209,7 +209,7 @@
       "archived": true
     },
     "tabbyml/tabby": {
-      "stars": 33908,
+      "stars": 33904,
       "forks": 1806,
       "description": "Self-hosted AI coding assistant",
       "homepage": "https://tabbyml.com",
@@ -229,8 +229,8 @@
       "archived": true
     },
     "zed-industries/zed": {
-      "stars": 97869,
-      "forks": 12298,
+      "stars": 97940,
+      "forks": 12310,
       "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
       "homepage": "https://zed.dev",
       "topics": [
